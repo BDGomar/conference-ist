@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+  overflow-x: hidden;
+}
+
+/* Variables de couleurs */
+:root {
+  --primary-green: #1a3d0a;
+  --light-green: #2d5016;
+  --yellow: #FFD700;
+  --pink: #FFB6C1;
+  --black: #000000;
+  --white: #ffffff;
+}
