@@ -5,6 +5,10 @@ import PosterSection from './components/PosterSection'
 import InfoSection from './components/InfoSection'
 import AboutSection from './components/AboutSection'
 import PartnersSection from './components/PartnersSection'
+import SpeakersSection from './components/SpeakersSection'
+import OrganizerMessage from './components/OrganizerMessage'
+import PhotoGallery from './components/PhotoGallery'
+import ThankYouMessage from './components/ThankYouMessage'
 import Footer from './components/Footer'
 
 function App() {
@@ -16,6 +20,10 @@ function App() {
       <InfoSection />
       <AboutSection />
       <PartnersSection />
+      <SpeakersSection />
+      <OrganizerMessage />
+      <PhotoGallery />
+      <ThankYouMessage />
       <Footer />
     </div>
   )

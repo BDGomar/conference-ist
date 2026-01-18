@@ -1,0 +1,133 @@
+.organizer-message-section {
+  padding: 80px 20px;
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.organizer-message-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.organizer-message-title {
+  font-size: 2.5rem;
+  color: var(--primary-green);
+  text-align: center;
+  margin-bottom: 50px;
+  font-weight: 700;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.organizer-message-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-green), var(--yellow));
+  border-radius: 2px;
+}
+
+.organizer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.organizer-photo-wrapper {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.organizer-photo-wrapper:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.organizer-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.organizer-text {
+  max-width: 900px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.organizer-name {
+  font-size: 1.8rem;
+  color: var(--primary-green);
+  margin-bottom: 30px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.organizer-message {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  text-align: justify;
+}
+
+.organizer-message p {
+  margin-bottom: 20px;
+}
+
+.organizer-message p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .organizer-message-section {
+    padding: 60px 20px;
+  }
+
+  .organizer-message-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+
+  .organizer-name {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+
+  .organizer-message {
+    font-size: 1rem;
+    text-align: left;
+  }
+
+  .organizer-content {
+    gap: 30px;
+  }
+
+  .organizer-photo-wrapper {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .organizer-message-title {
+    font-size: 1.75rem;
+  }
+
+  .organizer-name {
+    font-size: 1.3rem;
+  }
+
+  .organizer-message {
+    font-size: 0.95rem;
+  }
+}
+
