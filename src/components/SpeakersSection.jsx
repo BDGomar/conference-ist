@@ -35,6 +35,13 @@ function SpeakersSection() {
     }
   ]
 
+  const marraine = {
+    name: "Mme NIAMÉ",
+    title: "Marraine de la conférence",
+    photo: "/speakers/niamie.jpg",
+    description: "Pour sa présence, ses encouragements et son soutien précieux"
+  }
+
   return (
     <section className="speakers-section">
       <div className="speakers-container">
@@ -42,6 +49,30 @@ function SpeakersSection() {
         <p className="speakers-description">
           Découvrez les experts qui ont partagé leur savoir et leur expérience lors de cette conférence.
         </p>
+        
+        {/* Section Marraine */}
+        <div className="marraine-section">
+          <div className="marraine-card">
+            <div className="marraine-photo-wrapper">
+              <img 
+                src={marraine.photo} 
+                alt={marraine.name}
+                className="marraine-photo"
+                onError={(e) => {
+                  e.target.src = '/favicon.png'
+                  e.target.style.opacity = '0.3'
+                }}
+              />
+            </div>
+            <div className="marraine-info">
+              <div className="marraine-badge">Marraine</div>
+              <h3 className="marraine-name">{marraine.name}</h3>
+              <p className="marraine-title">{marraine.title}</p>
+              <p className="marraine-description">{marraine.description}</p>
+            </div>
+          </div>
+        </div>
+
         <div className="speakers-grid">
           {speakers.map((speaker) => (
             <div key={speaker.id} className="speaker-card">

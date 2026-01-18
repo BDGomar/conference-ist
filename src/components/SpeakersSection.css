@@ -40,9 +40,92 @@
   margin-right: auto;
 }
 
+/* Section Marraine */
+.marraine-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.marraine-card {
+  background: linear-gradient(135deg, var(--primary-green) 0%, var(--light-green) 100%);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(26, 61, 10, 0.3);
+  transition: all 0.3s ease;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.marraine-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(26, 61, 10, 0.4);
+}
+
+.marraine-photo-wrapper {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.marraine-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.marraine-card:hover .marraine-photo {
+  transform: scale(1.05);
+}
+
+.marraine-info {
+  padding: 30px;
+  text-align: center;
+  color: white;
+}
+
+.marraine-badge {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--primary-green);
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.marraine-name {
+  font-size: 1.6rem;
+  color: white;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.marraine-title {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.marraine-description {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-style: italic;
+  line-height: 1.6;
+}
+
 .speakers-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 30px;
   margin-top: 40px;
 }
@@ -134,8 +217,24 @@
     margin-bottom: 40px;
   }
 
+  .marraine-section {
+    margin-bottom: 40px;
+  }
+
+  .marraine-photo-wrapper {
+    height: 300px;
+  }
+
+  .marraine-info {
+    padding: 25px 20px;
+  }
+
+  .marraine-name {
+    font-size: 1.4rem;
+  }
+
   .speakers-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 25px;
   }
 
@@ -152,6 +251,12 @@
   }
 }
 
+@media (max-width: 1024px) {
+  .speakers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 480px) {
   .speakers-title {
     font-size: 1.75rem;
@@ -159,6 +264,10 @@
 
   .speaker-photo-wrapper {
     height: 220px;
+  }
+
+  .speakers-grid {
+    grid-template-columns: 1fr;
   }
 }
 
